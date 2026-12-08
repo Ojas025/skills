@@ -1,0 +1,13 @@
+interface:
+  display_name: README Design
+  short_description: Craft evidence-led, visually coherent READMEs
+  default_prompt: Use $readme-design to create or redesign the README for this repository.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

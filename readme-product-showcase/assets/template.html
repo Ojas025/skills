@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8">
+<style>
+:root{--ink:#17191c;--muted:#555c66;--accent:#2457d6;--on-accent:#fff;--line:#d5d9df;--display:system-ui,sans-serif;--mono:ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root{--ink:#f2f4f7;--muted:#a9b1bc;--accent:#7ea2ff;--on-accent:#0d1117;--line:#343b45}}
+body{margin:0;background:transparent;color:var(--ink);font-family:var(--display)}
+[data-asset]{box-sizing:border-box;margin:0 0 24px;width:max-content}
+.hero{width:880px;padding:56px 32px;text-align:center;border-bottom:2px solid var(--line)}
+.hero h1{font-size:76px;margin:0;letter-spacing:-.03em}.hero p{font-size:30px;color:var(--muted);margin:16px 0 0}
+.heading{height:72px;padding:0 24px;display:flex;align-items:center;font-size:40px;font-weight:650}.heading::before{content:"";width:14px;height:14px;background:var(--accent);margin-right:18px}
+.button{height:52px;padding:0 28px;display:flex;align-items:center;border-radius:6px;background:var(--accent);color:var(--on-accent);font:600 20px var(--mono)}
+</style>
+<header class="hero" data-asset="hero" data-alt="Project: one sentence on what it does"><h1>Project</h1><p>One sentence on what it does</p></header>
+<div class="heading" data-asset="heading-how" data-alt="How it works">How it works</div>
+<div class="button" data-asset="button-start" data-alt="Get started">Get started</div>
