@@ -1,11 +1,11 @@
 ---
 name: readme-hero-demo
-description: Design premium GitHub README showcases with original wide branded banners, concise product messaging, verified badges, real product screenshots and short cinematic product demos, including reproducible VHS terminal GIFs. Use for README makeovers, project launches, portfolio repositories, UI walkthroughs, command-line demos, and generating or refreshing repository showcase assets.
+description: Design premium GitHub README showcases with original wide branded banners, README-wide visual branding, concise product messaging, palette-matched verified badges, real product screenshots, and optional user-approved short cinematic product demos, including reproducible VHS terminal GIFs. Use for README makeovers, project launches, portfolio repositories, UI walkthroughs, command-line demos, and generating or refreshing repository showcase assets.
 ---
 
 # README Hero and Product Demo
 
-Make the opening of a repository feel like a polished product launch, without turning the README into an inaccessible poster. Preserve the useful documentation below it. Deliver real, repeatable demonstrations, not invented functionality.
+Make the entire README feel like a cohesive, polished product launch, without turning the documentation into an inaccessible poster. Carry the hero's visual identity through the body while preserving useful documentation. Treat animated demonstrations as opt-in: ask before recording, generating, or adding one, and use only real, repeatable demonstrations, not invented functionality.
 
 ## Design references
 
@@ -26,10 +26,16 @@ Determine:
 - Canonical name, audience, purpose and strongest one or two verified differentiators.
 - Whether the showcase should demonstrate a web UI, desktop UI, CLI/TUI, API, library or a combination.
 - Original logo, palette, typography, screenshots, existing recordings and supported platforms.
-- A short complete workflow with a clear start, action and observable payoff.
+- If the user opts into a demo, a short complete workflow with a clear start, action and observable payoff.
 - Which real links and metadata are useful to the viewer: documentation, installation, demo, release, license, CI status, supported frameworks or integrations.
 
 Never invent release numbers, benchmarks, compatibility, stars, user counts, integrations, security claims or generated outputs. Confirm the evidence or omit the claim.
+
+### Ask before adding a demo (required)
+
+Before creating, capturing, generating, replacing, embedding, or publishing any new demo video, GIF, VHS recording, or animated walkthrough, ask the user whether they want one and how it should be made. A generic README makeover is not permission to add an animated demo; do not assume consent from the project type, available tooling, or reference READMEs.
+
+Ask a concise question with choices such as: **“Would you like to include a demo? You can provide a recording, have me capture a real workflow (VHS for CLI), use a static screenshot, or skip the demo.”** If the user explicitly requests a video or GIF, ask them to provide the footage or approve capturing it, and confirm the workflow and format. Wait for the answer before doing any demo work. Continue the branded README and other documentation improvements while awaiting confirmation. If the user declines or does not answer, omit the new animated demo and its placeholders; preserve existing demo assets and links unless the user asks to change them. An approved user-provided demo should not be replaced with a newly captured one without permission.
 
 ## 2. Build a branded hero
 
@@ -39,7 +45,7 @@ Preferred layout, in order:
 2. **One H1.** Use the exact project name in readable HTML/Markdown.
 3. **Short value proposition.** One strong sentence and, optionally, one more line explaining the verified differentiator.
 4. **Useful navigation links and badges.** Keep them compact and relevant.
-5. **Large real product preview.** Use a demo GIF, embedded video when supported, or a genuine screenshot with a linked recording.
+5. **Optional large real product preview.** If the user approves a demo, use a demo GIF, embedded video when supported, or a genuine screenshot with a linked recording. Otherwise omit the animated preview; use an appropriate static screenshot only when agreed.
 
 ### Banner art direction
 
@@ -56,13 +62,24 @@ Choose a project-specific visual concept, not a universal generic gradient. A de
 
 If an original banner cannot be generated, design a minimal wordmark-led hero and state the limitation. Do not quietly substitute a reference project's header.
 
+### Extend the visual identity throughout the README (required)
+
+Use the hero/title's actual color scheme as the design system for the entire document, not just the opening banner. Identify a base/background, readable foreground, primary accent, secondary accents, and any recurring motif from the existing brand or approved banner. Apply them consistently from the hero through the last section, adapting the theme to each project's own identity rather than hardcoding a palette.
+
+- Recolor technology and metadata badges to a coherent version of the banner palette. Prefer compact, locally stored and individually linked SVG badges or verified badge-service links; keep badge text readable and factually accurate.
+- Carry the same accents into section headings and dividers using restrained local assets, such as a small brand motif beside an ordinary Markdown heading or a thin branded ribbon. Keep native heading text, heading levels, anchors, and navigation intact; decorative images have empty alt text.
+- Give useful architecture diagrams, workflows, illustrations, and feature visuals the same palette, line weights, shapes, and typography. Show only verified relationships from the source code; never add a diagram solely to decorate the page or replace useful text with images.
+- For approved demos, coordinate surrounding frames, borders, and captions with the brand; choose a matching VHS terminal theme when applicable. Do not recolor the real application or falsify its appearance. Use the same design language for a concise attribution/footer while keeping existing credits and links.
+- GitHub sanitizes custom CSS, so use ordinary Markdown, supported HTML, local SVG/PNG/WebP assets and picture variants where helpful. Do not depend on inline CSS, scripts, custom fonts (unless contained in rendered assets), or arbitrary text colors. Check contrast, meaningful alt text, mobile legibility, and light/dark backgrounds. Keep code, installation instructions, tables, API descriptions, and all substantive content selectable, searchable and accessible as text.
+- Store assets under the repository's existing convention (for example, `assets/readme/`). Reuse shared accents instead of adding dozens of nearly identical images; avoid excessive ornament, duplicate headings, or overloading the page.
+
 ### Copy and badges
 
-Use specific language that explains the outcome, not just the stack. Keep links such as Documentation, Live Demo and Installation only when the destinations are valid. Include roughly three to five substantiated badges when useful. Prefer consistent badge styling and local assets when external badge service availability is uncertain. A badge must link to its actual source. No fake license, release, CI, platform or popularity badge.
+Use specific language that explains the outcome, not just the stack. Keep links such as Documentation, Live Demo and Installation only when the destinations are valid. Include roughly three to five substantiated badges when useful. Use the README-wide brand palette for consistent badge styling and prefer local assets when external badge service availability is uncertain. A badge must link to its actual source. No fake license, release, CI, platform or popularity badge.
 
 ## 3. Plan the demonstration
 
-Pick the product's strongest working interaction, not a screen recording of the README. Use real data that is safe to display.
+Proceed only after the user has explicitly opted into the demo and agreed on its source and workflow; otherwise skip sections 3–5 and omit new animated assets in sections 6–8. Pick the product's strongest working interaction, not a screen recording of the README. Use real data that is safe to display.
 
 | Phase | Typical time | Desired outcome |
 |---|---:|---|
@@ -76,7 +93,7 @@ Example workflows: upload a document and ask for an answer; build or trigger a v
 
 ## 4. Capture a real visual-product walkthrough
 
-For web apps or graphical tools, prefer genuine recordings in the style of a product launch video:
+For approved web app or graphical demos, prefer genuine recordings in the style of a product launch video:
 
 1. Launch the project using documented instructions in an isolated test environment. Confirm that the feature works before capturing.
 2. Choose a clean test account and relevant sample data. Set a consistent viewport near 1280x720 or larger if the content needs it.
@@ -89,7 +106,7 @@ Record silent media unless the user requests audio. Avoid publishing real messag
 
 ## 5. Capture CLI/TUI demos with VHS
 
-Use VHS as the preferred real terminal recorder rather than animating fabricated output or showing a handful of static transcript frames. Save the tape source so the demonstration is reproducible.
+After receiving permission to capture a CLI/TUI demo, use VHS as the preferred real terminal recorder rather than animating fabricated output or showing a handful of static transcript frames. Save the tape source so the demonstration is reproducible.
 
 Check whether VHS and FFmpeg are installed, and whether the shell and application are accessible:
 
@@ -102,7 +119,7 @@ If missing, obtain appropriate authorization and follow the upstream [installati
 
 ### Tape template
 
-Create `assets/demo.tape`, replacing the example command and expected result with the actual project's validated workflow. Use a different theme or size where appropriate. This example uses a harmless shell command to show syntax only; never use its output as a product demo.
+Create `assets/demo.tape`, replacing the example command and expected result with the actual project's validated workflow. Select a theme matching the hero's color palette and adjust the size where appropriate. The template theme is illustrative, not a default mandated across projects. This example uses a harmless shell command to show syntax only; never use its output as a product demo.
 
 ```tape
 Output assets/demo.gif
@@ -150,8 +167,9 @@ Prefer the repository's existing asset convention. Default to:
 README.md
 assets/
   banner.png
-  demo.gif
-  demo.tape      # CLI/TUI only, if VHS used
+  readme/        # optional reusable theme accents, badges, diagrams
+  demo.gif       # only with explicit user approval
+  demo.tape      # approved CLI/TUI demo only, if VHS used
   screenshot.png # optional, authentic product preview
 ```
 
@@ -167,7 +185,7 @@ Choose resolution and frame rate based on UI detail; 12–18 fps at 960–1200 p
 
 ## 7. Assemble README.md
 
-Adapt this template to the repository. Replace every placeholder and omit sections without validated assets or links.
+Adapt this template to the repository. Replace every placeholder and omit sections without validated assets or links. Include the demo image and caption in the template only after the user has opted in; otherwise omit both and continue with the rest of the README-wide theme.
 
 ```html
 <p align="center">
@@ -198,18 +216,18 @@ Adapt this template to the repository. Replace every placeholder and omit sectio
 <p align="center"><sub>Explain what the demonstration shows in one sentence.</sub></p>
 ```
 
-Use one coherent hero. If the banner already communicates the visual identity, avoid a redundant decorative logo row. For a CLI project, a compact wordmark and beautiful VHS demo may be more effective than a huge illustration. For UI projects, make the actual product preview the focal point immediately after the brand introduction.
+Use one coherent hero. If the banner already communicates the visual identity, avoid a redundant decorative logo row. For a CLI project, a compact wordmark and an approved VHS demo may be more effective than a huge illustration. For UI projects with an approved demo, make the actual product preview the focal point immediately after the brand introduction. Without an approved demo, let the branded hero, concise introduction, navigation, and useful architecture or feature content stand on their own.
 
-Preserve architecture, installation, usage, features, licensing and attribution beneath the hero. Do not remove unrelated documentation or produce an indistinguishable clone of another project's branding.
+Apply the README-wide theme to architecture, installation, usage, features, licensing and attribution beneath the hero, preserving their content. Do not remove unrelated documentation or produce an indistinguishable clone of another project's branding.
 
 ## 8. Validate and deliver
 
 - Check every claim and badge against the actual repository and generated assets.
-- Verify all relative asset paths and the visual hierarchy in README rendering. Check light/dark backgrounds and mobile-size legibility.
-- Confirm the demo decodes, has multiple frames, shows the genuine result, and has a readable end hold. Review any edits and ensure no private data is visible.
+- Verify all relative asset paths, heading anchors, and links in README rendering. Check that the hero, badges, headings, dividers, diagrams and footer share a coherent palette, and check light/dark backgrounds and mobile-size legibility.
+- Confirm that every newly added animated demo has explicit user approval. If approved, confirm the demo decodes, has multiple frames, shows the genuine result, and has a readable end hold. Review any edits and ensure no private data is visible. If no demo was approved, check that no new animated media or placeholders were added.
 - For VHS, ensure the generated tape references real safe commands and is repeatable. Report if replay or a particular tool could not be tested.
 - Review the README diff and preserve unrelated sections.
-- Deliver the modified README, original banner, real demo asset, and tape when applicable. Include a preview if useful. If a capture failed, provide the completed hero and specific reason, with a storyboard rather than fabricated footage.
+- Deliver the modified README, original banner, reusable branding assets, and approved real demo asset and tape when applicable. Include a preview if useful. If an approved capture failed, provide the completed themed README and specific reason, with a storyboard rather than fabricated footage.
 - Do not commit, push, publish externally or change the user's repository without authorization.
 
-The default aesthetic should be recognizable as a cohesive product launch rather than a generic logo, badge strip and static terminal screenshot.
+The default aesthetic should be recognizable as a cohesive, project-specific product launch from top to bottom, with animated media added only at the user's request and after confirmation.
